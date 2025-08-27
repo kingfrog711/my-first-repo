@@ -5,3 +5,5 @@ NPM: 2406453461
 Class: PBP KKI
 
 Hobby: Sleeping
+
+Class: Computer Science
